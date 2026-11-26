@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Metricool OAuth — kanaly</title>
+  <script src="callback.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Авторизация Metricool</h1>
+    <p id="status" role="status">Ожидание результата авторизации.</p>
+    <section id="result" hidden>
+      <label for="callback">Адрес для вставки в PowerShell</label>
+      <p><textarea id="callback" rows="4" cols="60" readonly spellcheck="false"></textarea></p>
+      <button id="copy" type="button">Скопировать адрес</button>
+    </section>
+  </main>
+</body>
+</html>
