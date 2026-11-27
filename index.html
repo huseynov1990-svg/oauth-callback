@@ -4,14 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src https://app.metricool.com; base-uri 'none'; form-action 'none'">
   <title>Metricool OAuth — kanaly</title>
   <script src="callback.js" defer></script>
 </head>
 <body>
   <main>
     <h1>Авторизация Metricool</h1>
-    <p id="status" role="status">Ожидание результата авторизации.</p>
+    <p id="status" role="status">Для настройки автопостинга с телефона войди в Metricool.</p>
+    <button id="start" type="button">Войти в Metricool</button>
+    <section id="github-setup" hidden>
+      <p>В GitHub создай или обнови Secret с именем <strong>METRICOOL_MCP_OAUTH</strong>.</p>
+      <button id="copy-secret" type="button">Скопировать значение секрета</button>
+      <p><a href="https://github.com/huseynov1990-svg/kanaly/settings/secrets/actions" target="_blank" rel="noopener noreferrer">Открыть GitHub Secrets</a></p>
+      <textarea id="secret-value" rows="4" cols="45" readonly spellcheck="false" hidden aria-label="Значение секрета"></textarea>
+    </section>
     <section id="result" hidden>
       <label for="callback">Адрес для вставки в PowerShell</label>
       <p><textarea id="callback" rows="4" cols="60" readonly spellcheck="false"></textarea></p>
